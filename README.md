@@ -167,3 +167,10 @@ No dependency parse → no real syntactic passive/agency detection, only lexical
 ## License
 
 The owner's original work in this repository is dedicated to the public domain under **[CC0 1.0 Universal](LICENSE)**. This dedication covers owner-authored material only. The 2026-10-15 tracked-file/provenance review found no third-party or vendored files; any material carrying its own rights or notice retains those terms and is recorded in `LICENSE_HISTORY.md`.
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
